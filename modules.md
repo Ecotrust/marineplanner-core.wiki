@@ -6,7 +6,7 @@
       * calculation/manipulation (this might actually be in madrona-manipulators)
       * export/format options
 * [MADRONA-MANIPULATORS](https://github.com/Ecotrust/madrona-manipulators)
-   * 
+   * (TODO)
 * [MP-VISUALIZE](https://github.com/Ecotrust/mp-visualize)
    * Currently holds the keys to synchronizing everything
    * Intended to be the front-end integration for all of the elements - revealing and exposing user access to the modules that are installed alongside it.
@@ -25,14 +25,14 @@
 * [MADRONA-SCENARIOS](https://github.com/Ecotrust/madrona-scenarios)
    * Many tools to aid in scenario planning, filter/queries, and reporting
 * [MADRONA-FORMS](https://github.com/Ecotrust/madrona-forms)
-   * 
+   * (TODO)
 * [MP-CLIPPING](https://github.com/Ecotrust/mp-clipping)
    * Enables adding a mask layer that all features drawn (via mp-drawing) will be clipped to.
 * [MP-EXPLORE](https://github.com/Ecotrust/mp-explore)
-   * 
+   * (TODO)
 * [MP-PROXY](https://github.com/Ecotrust/mp-proxy)
-   * 
+   * (TODO)
 * [MARCO-MAP_GROUPS](https://github.com/Ecotrust/marco-map_groups)
-   * 
+   * (TODO)
 * [P97SETTINGS](https://github.com/Ecotrust/p97settings)
-   * 
+   * (TODO)
